@@ -26,11 +26,11 @@ showing the 10 mile segment and direction of travel.
  
 ## **Project Objectives**
 
-1. Preprocess the NHPN I-90 JSON data into a lookup fle that needs no third party database. 
-2. Read the eastbound and westbound GPS log fles. 
-3. Match each GPS point to the closest highway segment and its mile marker. 
-4. Determine direction of travel using at least three log entries. 
-5. Output an updated GPS fle with the Channel ID appended as a new feld. 
+Preprocess the NHPN I-90 JSON data into a lookup file that needs no third party database. 
+Read the eastbound and westbound GPS log files.
+Match each GPS point to the closest highway segment and its mile marker.
+Determine direction of travel using at least three log entries.
+Output an updated GPS file with the Channel ID appended as a new field. 
  
 ## **Scope**
 
@@ -97,6 +97,7 @@ _Constraints_
 
 ## Risks
 _Risk Mitigation_
-Member unavailable Cross-train team members 
-Schedule delays Weekly progress reviews 
-Technical difficulty Build prototype early 
+
+Member unavailable - Cross-train team members
+Schedule delays - Weekly progress reviews
+Technical difficulty- Build prototype early
