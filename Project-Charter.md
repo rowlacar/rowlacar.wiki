@@ -2,29 +2,27 @@
 Fall 2026 
 Project Charter 
 
-## **Project Information**
+## Project Information
 
-- **Project Name:** HI_Chan 
-- **Team Name:** Team Seven 
-- **Course:** CSCD 350 
-- **Professor:** Mrs. Thurston 
+**Project Name:** HI_Chan<br>
+**Team Name:** Team Seven<br>
+**Course:** CSCD 350<br>
+**Professor:** Mrs. Thurston 
 
-## **Team:**
+### Team
 
-Malachi McCormick
-
-Justus Danielli
-
-Carl Rowland 
+Malachi McCormick<br>
+Justus Danielli<br>
+Carl Rowland
 
  
-## **Project Purpose**
+## Project Purpose
 
  The purpose is to build a proof of concept program that reads GPS log data from trucks on Interstate 90 
 in Washington and Idaho, matches each point to a highway segment, and labels it with a Channel ID 
 showing the 10 mile segment and direction of travel. 
  
-## **Project Objectives**
+## Project Objectives
 
 Preprocess the NHPN I-90 JSON data into a lookup file that needs no third party database. 
 Read the eastbound and westbound GPS log files.
@@ -32,7 +30,7 @@ Match each GPS point to the closest highway segment and its mile marker.
 Determine direction of travel using at least three log entries.
 Output an updated GPS file with the Channel ID appended as a new field. 
  
-## **Scope**
+## Scope
 
 _In Scope_
 - Preprocessing the NHPN data into a faster lookup format 
@@ -49,37 +47,25 @@ _Out of Scope_
 - Highways other than I-90 and states other than WA and ID 
 - Third party database software 
 
-## **Stakeholders**
-Mrs. Thurston - Customer/Sponsor
- 
-Malachi, Carl, Justus - Developers
-
-Mrs. Thurston, Shane Moore - End Users
-
+## Stakeholders
+Mrs. Thurston - Customer/Sponsor<br>
+Malachi, Carl, Justus - Developers<br>
+Mrs. Thurston, Shane Moore - End Users<br>
 Shane Moore - Reviewer 
 
 ## Major Deliverables
 
 
-Charter, Communication Plan, Wiki 10/5/26
-
-Functional Requirements, Project Schedule 10/12/26
-
-Architecture, Non-Functional requirements, Acceptance test plan, System Test  10/19/26 
-
-Detailed Design, Integration Test, Traceability Matrix 10/26/26 
-
-Source Code, Unit Tests 11/2/26 
-
-Issue Tracking Platform 11/9/26 
-
-Test Reports 11/16/26 
-
-Metrics Reports 11/23/26 
-
-Post-Mortem Report 11/30/26 
-
-Final Presentation 12/7/26 
+Charter, Communication Plan, Wiki **10/5/26**<br>
+Functional Requirements, Project Schedule **10/12/26**<br>
+Architecture, Non-Functional requirements, Acceptance test plan, System Test **10/19/26** <br>
+Detailed Design, Integration Test, Traceability Matrix **10/26/26**<br>
+Source Code, Unit Tests **11/2/26**<br>
+Issue Tracking Platform **11/9/26**<br>
+Test Reports **11/16/26**<br>
+Metrics Reports **11/23/26**<br>
+Post-Mortem Report **11/30/26**<br>
+Final Presentation **12/7/26**<br>
 
 ## Assumptions and Constraints
 
@@ -98,6 +84,6 @@ _Constraints_
 ## Risks
 _Risk Mitigation_
 
-Member unavailable - Cross-train team members
-Schedule delays - Weekly progress reviews
+Member unavailable - Cross-train team members<br>
+Schedule delays - Weekly progress reviews<br>
 Technical difficulty- Build prototype early
