@@ -50,11 +50,13 @@ _Out of Scope_
 - Third party database software 
 
 ## **Stakeholders**
-Stakeholder Role 
-Mrs. Thurston Customer/Sponsor 
-Malachi, Carl, Justus Developers 
-Mrs. Thurston, Shane Moore End Users 
-Shane Moore Reviewer 
+Mrs. Thurston - Customer/Sponsor
+ 
+Malachi, Carl, Justus - Developers
+
+Mrs. Thurston, Shane Moore - End Users
+
+Shane Moore - Reviewer 
 
 ## Major Deliverables
 
@@ -81,17 +83,17 @@ Final Presentation 12/7/26
 
 ## Assumptions and Constraints
 
-_Assumptions _
+_Assumptions_
 - Every GPS point in the logs is on I-90, so a matching segment always exists. 
 - The NHPN data is accurate and complete for I-90 in WA and ID. 
 - GPS entries are 10 seconds apart. 
 - Team members contribute equally. 
 
 _Constraints_
-• 10 week schedule 
-• No third party database software 
-• Must use approved technologies 
-• Direction can't be known until the third log entry 
+- 10 week schedule 
+- No third party database software 
+- Must use approved technologies 
+- Direction can't be known until the third log entry 
 
 ## Risks
 _Risk Mitigation_
