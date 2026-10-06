@@ -54,20 +54,30 @@ Malachi, Carl, Justus Developers
 Mrs. Thurston, Shane Moore End Users 
 Shane Moore Reviewer 
 
-## **6. Major Deliverables**
-Deliverable Due Date 
-Charter, Communication Plan, Wiki 10/5/26 
-Functional Requirements, Project Schedule 10/12/26 
+## 6. Major Deliverables
+
+
+Charter, Communication Plan, Wiki 10/5/26
+
+Functional Requirements, Project Schedule 10/12/26
+
 Architecture, Non-Functional requirements, Acceptance test plan, System Test  10/19/26 
+
 Detailed Design, Integration Test, Traceability Matrix 10/26/26 
+
 Source Code, Unit Tests 11/2/26 
+
 Issue Tracking Platform 11/9/26 
+
 Test Reports 11/16/26 
+
 Metrics Reports 11/23/26 
+
 Post-Mortem Report 11/30/26 
+
 Final Presentation 12/7/26 
 
-## **7. Assumptions and Constraints** 
+## 7. Assumptions and Constraints
 
 _Assumptions _
 - Every GPS point in the logs is on I-90, so a matching segment always exists. 
@@ -75,14 +85,14 @@ _Assumptions _
 - GPS entries are 10 seconds apart. 
 - Team members contribute equally. 
 
-_Constraints _
+_Constraints_
 • 10 week schedule 
 • No third party database software 
 • Must use approved technologies 
 • Direction can't be known until the third log entry 
 
-## ** 8. Risks **
-_Risk Mitigation _
+## 8. Risks
+_Risk Mitigation_
 Member unavailable Cross-train team members 
 Schedule delays Weekly progress reviews 
 Technical difficulty Build prototype early 
