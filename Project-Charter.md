@@ -2,7 +2,7 @@
 Fall 2026 
 Project Charter 
 
-## **1. Project Information**
+## **Project Information**
 
 - **Project Name:** HI_Chan 
 - **Team Name:** Team Seven 
@@ -11,18 +11,20 @@ Project Charter
 
 ## **Team:**
 
-Malachi McCormick 
-Justus Danielli 
+Malachi McCormick
+
+Justus Danielli
+
 Carl Rowland 
 
  
-## **2. Project Purpose**
+## **Project Purpose**
 
  The purpose is to build a proof of concept program that reads GPS log data from trucks on Interstate 90 
 in Washington and Idaho, matches each point to a highway segment, and labels it with a Channel ID 
 showing the 10 mile segment and direction of travel. 
  
-## **3. Project Objectives**
+## **Project Objectives**
 
 1. Preprocess the NHPN I-90 JSON data into a lookup fle that needs no third party database. 
 2. Read the eastbound and westbound GPS log fles. 
@@ -30,7 +32,7 @@ showing the 10 mile segment and direction of travel.
 4. Determine direction of travel using at least three log entries. 
 5. Output an updated GPS fle with the Channel ID appended as a new feld. 
  
-## **4. Scope**
+## **Scope**
 
 _In Scope_
 - Preprocessing the NHPN data into a faster lookup format 
@@ -47,14 +49,14 @@ _Out of Scope_
 - Highways other than I-90 and states other than WA and ID 
 - Third party database software 
 
-## **5. Stakeholders**
+## **Stakeholders**
 Stakeholder Role 
 Mrs. Thurston Customer/Sponsor 
 Malachi, Carl, Justus Developers 
 Mrs. Thurston, Shane Moore End Users 
 Shane Moore Reviewer 
 
-## 6. Major Deliverables
+## Major Deliverables
 
 
 Charter, Communication Plan, Wiki 10/5/26
@@ -77,7 +79,7 @@ Post-Mortem Report 11/30/26
 
 Final Presentation 12/7/26 
 
-## 7. Assumptions and Constraints
+## Assumptions and Constraints
 
 _Assumptions _
 - Every GPS point in the logs is on I-90, so a matching segment always exists. 
@@ -91,7 +93,7 @@ _Constraints_
 • Must use approved technologies 
 • Direction can't be known until the third log entry 
 
-## 8. Risks
+## Risks
 _Risk Mitigation_
 Member unavailable Cross-train team members 
 Schedule delays Weekly progress reviews 
